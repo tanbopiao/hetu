@@ -64,3 +64,16 @@ order = g.topological_order()  # 生成序
 
 - **保存价值**：河图生成对是最小的「生成有序」可验证样本——五对生数成数、方位各居其位，天然构成图谱的节点与边样例；断链现形、成环拒绝、只增不覆盖三条法度在图谱算子中全部可断言。
 - **利用方案**：与同谱仓互补——luoshu（洛书·守恒校验）、taiji（太极·守衡序列）、guinie（圭臬·质量门禁）各守一义；hetu 提供图谱语义基座，可作上游依赖供后续仓做拓扑序与依赖校验类算子复用。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
